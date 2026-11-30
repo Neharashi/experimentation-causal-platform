@@ -1,0 +1,16 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f5f3; color: #1a1a1a; }
+.page { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+h1 { margin-bottom: 4px; }
+.subtitle { color: #666; margin-top: 0; }
+.card { background: #fff; border: 1px solid #e2e2de; border-radius: 10px; padding: 16px 20px; margin: 16px 0; }
+.card h2 { font-size: 18px; margin-top: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+label { display: flex; flex-direction: column; font-size: 13px; color: #555; gap: 4px; }
+input[type="number"], select { padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+select { min-width: 320px; margin-right: 8px; }
+button { background: #2a78d6; color: #fff; border: 0; padding: 9px 16px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.result { border-color: #2a78d6; }
+.conclusion { font-size: 16px; line-height: 1.5; }
+.ok { color: #0f7b4a; }
+.error { color: #c8322f; background: #fbe6e5; padding: 10px; border-radius: 6px; }
